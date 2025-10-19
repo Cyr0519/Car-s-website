@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: #367D53;
+}
+
+header {
+    width: 95vw;
+    height: 10vh;
+    background-color: #0A292B;
+    align-content: center;
+    position: sticky;
+    padding: 20px;
+    border: 5px solid #000;
+
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+span {
+    color: #fff
+}
+
+button {
+    width: 80px;
+    height: 30px;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    background-color: #C0CFC4;
+}
+
+
+.container {
+    width: 1250px;
+    height: 60vh;
+    margin: 15px;
+    padding: 20px;
+
+}
+
+
+/*header*/
+.nav {
+    float: right;
+    left: 25px;
+
+
+}
+
+.nav ul {
+    display: inline-flex;
+
+
+}
+
+.nav ul li {
+    margin-right: 10px;
+    list-style: none;
+    font-size: 18px;
+    text-transform: uppercase;
+
+}
+
+/*Accuil*/
+#acceuil {
+    margin-top: 5px;
+    background-image: url(images/urus.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+#presentation {
+
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#presentation h2 {
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+#presentation button {
+    margin-left: 590px;
+    height: 35px;
+    background-color: #5B747D;
+}
+
+/*marque*/
+.marque {
+    margin-left: 450px;
+}
+
+.marque button {
+    width: 130px;
+    height: 110px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+/*Voitures*/
+#Voitures .container article {
+    width: 300px;
+    height: 300px;
+    border-radius: 7px;
+    background-color: transparent;
+    padding: 20px;
+    margin: 20px;
+    background-color: #1D6339;
+}
+
+#Voitures .container article h2 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+#Voitures .container article img {
+    margin: 10px;
+    margin-left: 60px;
+}
+
+.container article .buy {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.container article .buy .prix {
+    font-weight: bold;
+    color: #A62E0A;
+    margin: 10;
+}
+
+.container article .buy .achat {
+    color: #A62E0A;
+    text-transform: uppercase;
+
+}
+
+
+/*Contact*/
+
+#contact p {
+    text-align: center;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 70px;
+}
+
+#contact label {
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 5px;
+
+}
+
+#contact input {
+    height: 30px;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #062105;
+}
+
+.information {
+    margin-left: 440px;
+    margin-top: 30px;
+}
+
+/*footer*/
+footer {
+    margin-top: 50px;
+    height: 170px;
+    padding: 30px;
+    background-color: #000;
+    color: #fff;
+    align-content: center;
+}
+
+.insta {
+    margin-left: 30px;
+}
+
+footer .fin {
+    margin-top: 20px;
+    margin-left: 600px;
+}
